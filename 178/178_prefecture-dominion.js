@@ -28,7 +28,10 @@ export var createScene_test_4304 = async function () {
 
     // ----------------------------------------------------------------------
     // 1. 設定 (選択画面の初期値と調整パラメータ)
-    // ----------------------------------------------------------------------
+    // ---------------------------------------------------------------------
+//    const dbase = "./"
+    const dbase = "https://raw.githubusercontent.com/fnamuoo/webgl/main/178/"
+
     const CONFIG = {
         SKIP_MENU: false,           // true: 選択画面を飛ばして、下の値ですぐに開始
         STAGE: "prefecture",             // "prefecture" | "metro" | "municipal" | "random"
@@ -62,21 +65,21 @@ export var createScene_test_4304 = async function () {
         STORAGE_KEY: "prefecture-dominion-v8",
 // 旗に使う画像: [{ name: "島津", url: "https://…/mon.png" }, …] (最大15。CORS 可の URL)
         FLAG_URLS: [
-            { name: "菊", url: "textures/icon2w/菊の紋章2.png" },
-            { name: "葵", url: "textures/icon2w/葵の家紋アイコン.png" },
-            { name: "桐", url: "textures/icon2w/桐の家紋アイコン.png" },
-            { name: "三巴", url: "textures/icon2w/三つ巴の家紋アイコン.png" },
-            { name: "織田", url: "textures/icon2w/織田信長の家紋アイコン.png" },
-            { name: "六文銭", url: "textures/icon2w/真田幸村の家紋素材.png" },
-            { name: "梅鉢", url: "textures/icon2w/前田利家の家紋アイコン.png" },
-            { name: "島津", url: "textures/icon2w/島津義弘の家紋素材.png" },
-            { name: "武田", url: "textures/icon2w/武田信玄の家紋アイコン.png" },
-            { name: "北条", url: "textures/icon2w/北条氏康の家紋アイコン.png" },
-            { name: "明智", url: "textures/icon2w/明智光秀の桔梗の家紋アイコン.png" },
-            { name: "毛利", url: "textures/icon2w/毛利元就の家紋素材.png" },
-            { name: "六芒星", url: "textures/icon2w/ダビデの星のピクトグラム.png" },
-            { name: "太陽", url: "textures/icon2w/明るさアイコン.png" },
-            { name: "月桂冠", url: "textures/icon2w/月桂冠アイコン.png" },
+            { name: "菊", url: dbase+"textures/icon2w/菊の紋章2.png" },
+            { name: "葵", url: dbase+"textures/icon2w/葵の家紋アイコン.png" },
+            { name: "桐", url: dbase+"textures/icon2w/桐の家紋アイコン.png" },
+            { name: "三巴", url: dbase+"textures/icon2w/三つ巴の家紋アイコン.png" },
+            { name: "織田", url: dbase+"textures/icon2w/織田信長の家紋アイコン.png" },
+            { name: "六文銭", url: dbase+"textures/icon2w/真田幸村の家紋素材.png" },
+            { name: "梅鉢", url: dbase+"textures/icon2w/前田利家の家紋アイコン.png" },
+            { name: "島津", url: dbase+"textures/icon2w/島津義弘の家紋素材.png" },
+            { name: "武田", url: dbase+"textures/icon2w/武田信玄の家紋アイコン.png" },
+            { name: "北条", url: dbase+"textures/icon2w/北条氏康の家紋アイコン.png" },
+            { name: "明智", url: dbase+"textures/icon2w/明智光秀の桔梗の家紋アイコン.png" },
+            { name: "毛利", url: dbase+"textures/icon2w/毛利元就の家紋素材.png" },
+            { name: "六芒星", url: dbase+"textures/icon2w/ダビデの星のピクトグラム.png" },
+            { name: "太陽", url: dbase+"textures/icon2w/明るさアイコン.png" },
+            { name: "月桂冠", url: dbase+"textures/icon2w/月桂冠アイコン.png" },
         ],
         EARCUT_URL: "https://cdn.jsdelivr.net/npm/earcut@2.2.4/dist/earcut.min.js",
     };
