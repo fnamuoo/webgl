@@ -12,7 +12,7 @@
 
 - [playground](https://playground.babylonjs.com/?BabylonToolkit#LC0VIU)
   - 上記のURLにおいて、ツールバーの歯車マークから「EDITOR」のチェックを外せばウィンドウいっぱいに表示できます。歯車マークから「FULLSCREEN」を選べば全画面表示になります。
-- [ソース](184/)
+- [ソース](https://github.com/fnamuoo/webgl/blob/main/184/)
   - ローカルで動かす場合、上記ソースに加え、別途 git 内の [136/js](https://github.com/fnamuoo/webgl/tree/main/136/js) を ./js として配置してください。
 
 ## 概要
